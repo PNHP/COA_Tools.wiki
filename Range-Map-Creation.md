@@ -6,7 +6,7 @@ This step summarizes sgcnXpu data from the sqlite databases and joins in with co
 # Create the MXDs
 There's an automated step to this as well as a manual step. See below.
 ## Populate MXDs
-This is a python script that takes a template mxd (one for county, one for HUC08) and loads the species data into it. To run, use the script `2_coa_rangemap_mxd.py`-- make sure to update the path name (python isn't set up to use the same variables like we in R).
+This is a python script that takes a template mxd (one for county, one for HUC08) and loads the species data into it. To run, use the script `2_coa_rangemap_mxd.py` -- make sure to update the path name (python isn't set up to use the same variables like we in R).
 ## Manual Processing of the MXDs
 Due to some ArcPy limitations that prevent some parts of the MXD creation process from being automated the following steps need to be done to create the final product.  This normally takes about 15 minutes to complete both MXDs.
 1. Open the `SGCNCountyRangeMaps.mxd`

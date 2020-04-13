@@ -1,0 +1,1 @@
+All scripts are in the [scripts](https://github.com/PNHP/COA_Tools/tree/master/scripts) folder.
